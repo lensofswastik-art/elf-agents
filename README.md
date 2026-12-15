@@ -6,6 +6,6 @@ Drag elf agents (Sorter, Wrapper, Checker, Courier) onto the conveyor, tune how 
 
 It's a playful take on a real lesson: agentic AI is easy to set up and hard to make reliable. What makes it work is good system design and a human in the loop where mistakes matter.
 
-Play: 
+Play: Elf agents
 Built with: Three.js (r160), procedural models and textures, no other dependencies. One self-contained HTML file.
-Built by Swastik at Happening.
+Built by [Swastik](https://www.linkedin.com/in/swastik-bose007/) at [Happening](https://happening.design/).
