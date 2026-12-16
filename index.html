@@ -218,9 +218,9 @@ button.pill{cursor:pointer}
   .tray-head{padding:0 4px 7px; gap:2px 10px}
   .tray-head b{font-size:13.5px}
   .tray-head .hint{font-size:10.5px}
-  .cards{display:flex; overflow-x:auto; scroll-snap-type:x proximity; gap:6px; scrollbar-width:none; margin:0 -2px; padding:0 2px}
+  .cards{display:flex; overflow-x:auto; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; touch-action:pan-x; scroll-snap-type:x proximity; gap:6px; scrollbar-width:none; margin:0 -2px; padding:0 2px}
   .cards::-webkit-scrollbar{display:none}
-  .card{flex:0 0 auto; width:118px; grid-template-columns:40px 1fr; padding:6px 8px 7px 6px; column-gap:6px; border-radius:16px; scroll-snap-align:start}
+  .card{touch-action:pan-x; flex:0 0 auto; width:118px; grid-template-columns:40px 1fr; padding:6px 8px 7px 6px; column-gap:6px; border-radius:16px; scroll-snap-align:start}
   .card img{width:40px; height:40px; border-radius:12px}
   .card .nm{font-size:12.5px}
   .card .tg{font-size:9.5px; padding:0 6px; margin-top:3px}
